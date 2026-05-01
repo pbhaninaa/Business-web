@@ -1,6 +1,13 @@
 export default {
+  // GitHub Pages is static hosting, so we generate static output in CI.
   ssr: true,
-  target: 'server',
+  target: 'static',
+
+  router: {
+    // Repo: https://github.com/pbhaninaa/Business-web
+    // Pages site lives under /Business-web/
+    base: process.env.DEPLOY_ENV === 'gh-pages' ? '/Business-web/' : '/'
+  },
 
   experimental: {
     // Required for Nuxt 2 + modules that depend on @nuxt/kit (Nuxt 3 kit).

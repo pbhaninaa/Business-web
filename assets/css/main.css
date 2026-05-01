@@ -66,6 +66,18 @@ body {
   @apply focus:border-gold-500/40 focus:ring-2 focus:ring-gold-500/20;
 }
 
+/* Native select dropdowns can ignore bg/text styles (esp. Windows). Force readable options. */
+select.inp {
+  color-scheme: dark;
+}
+select.inp option {
+  background-color: #0B1630;
+  color: #ffffff;
+}
+select.inp option:disabled {
+  color: rgba(255, 255, 255, 0.6);
+}
+
 .badge {
   @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-semibold text-white/75;
 }
