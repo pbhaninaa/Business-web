@@ -1,0 +1,25 @@
+{
+  "name": "townrise-holdings",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TownRise Holdings (Pty) Ltd corporate website and SaaS products directory (Nuxt 2 / Vue 2).",
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate",
+    "lint": "eslint --ext .js,.vue --ignore-path .gitignore ."
+  },
+  "dependencies": {
+    "nuxt": "^2.17.3"
+  },
+  "devDependencies": {
+    "@nuxtjs/eslint-config": "^12.0.0",
+    "@nuxtjs/eslint-module": "^4.1.0",
+    "@nuxtjs/tailwindcss": "^6.12.0",
+    "ajv": "^8.20.0",
+    "ajv-keywords": "^5.1.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-nuxt": "^4.0.0"
+  }
+}
