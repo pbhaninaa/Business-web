@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/products/wheel-hub", (function(a){return {data:[{product:{key:"wheel-hub",icon:"◉",name:"Wheel Hub",category:"Automotive",description:"An automotive-focused app for wheel\u002Ftyre services, listings, and customer enquiries.",visitUrl:"#",learnMoreTo:"\u002Fproducts\u002Fwheel-hub",bucket:"done-folder",featured:a,demo:a}}],fetch:{},mutations:void 0}}(false)));

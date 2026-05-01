@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/products/job-search", (function(a){return {data:[{product:{key:"job-search",icon:"⌁",name:"Job Search",category:"Productivity",description:"A focused job search helper for tracking applications, follow-ups, and opportunities.",visitUrl:"#",learnMoreTo:"\u002Fproducts\u002Fjob-search",bucket:"done-folder",featured:a,demo:a}}],fetch:{},mutations:void 0}}(false)));

@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/products/loan-shark", (function(a){return {data:[{product:{key:"loan-shark",icon:"⟡",name:"Loan Shark",category:"Finance",description:"A finance-focused app for managing loans, repayments, and basic tracking workflows.",visitUrl:"#",learnMoreTo:"\u002Fproducts\u002Floan-shark",bucket:"done-folder",featured:a,demo:a}}],fetch:{},mutations:void 0}}(false)));

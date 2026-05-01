@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/products/my-portfolio", (function(a){return {data:[{product:{key:"my-portfolio",icon:"◎",name:"My Portfolio",category:"Brand & Presence",description:"A personal portfolio app for showcasing work, skills, and projects.",visitUrl:"#",learnMoreTo:"\u002Fproducts\u002Fmy-portfolio",bucket:"done-folder",featured:a,demo:a}}],fetch:{},mutations:void 0}}(false)));

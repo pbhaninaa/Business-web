@@ -9,6 +9,12 @@ export default {
     base: process.env.DEPLOY_ENV === 'gh-pages' ? '/Business-web/' : '/'
   },
 
+  generate: {
+    // GitHub Pages can publish from /docs on main branch.
+    dir: 'docs',
+    fallback: true
+  },
+
   experimental: {
     // Required for Nuxt 2 + modules that depend on @nuxt/kit (Nuxt 3 kit).
     // Nuxt 2 doesn't define `options.experimental` by default, and @nuxt/kit reads it.
