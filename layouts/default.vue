@@ -9,6 +9,12 @@
 </template>
 
 <script>
-export default { name: 'DefaultLayout' }
+export default {
+  name: 'DefaultLayout',
+  pageTransition: {
+    name: 'page',
+    mode: 'out-in'
+  }
+}
 </script>
 
