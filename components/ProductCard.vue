@@ -1,42 +1,48 @@
 <template>
-  <div class="card h-full p-6 flex flex-col transition hover:bg-white/7 hover:-translate-y-[1px]">
-      <div class="flex items-start justify-between gap-4">
-        <div class="flex items-start gap-3 min-w-0">
-          <div class="h-11 w-11 shrink-0 rounded-2xl bg-white/5 ring-1 ring-white/10 grid place-items-center">
-            <span class="text-gold-500 font-extrabold">{{ icon }}</span>
-          </div>
-          <div class="min-w-0">
-            <div class="text-base font-semibold tracking-tight leading-snug">{{ name }}</div>
-            <div class="mt-1 inline-flex items-center gap-2 text-xs text-white/60">
-              <span class="truncate">{{ category }}</span>
-            </div>
-          </div>
+  <div class="card h-full p-6 flex flex-col transition hover:bg-white/7">
+    <div class="flex items-start justify-between gap-4">
+      <div class="flex items-start gap-3 min-w-0">
+        <div class="h-12 w-12 shrink-0 rounded-2xl bg-white/5 ring-1 ring-white/10 grid place-items-center">
+          <span class="text-gold-500 font-extrabold text-lg leading-none">{{ icon }}</span>
         </div>
-        <div class="flex flex-wrap items-center justify-end gap-2">
-          <span v-if="tag" class="badge">{{ tag }}</span>
-          <span v-if="featured" class="badge badge-gold">Featured</span>
-          <span v-if="demo" class="badge badge-green">Demo</span>
+        <div class="min-w-0">
+          <div class="text-base font-semibold tracking-tight leading-snug">
+            {{ name }}
+          </div>
+          <div class="mt-1 text-xs text-white/60 truncate">
+            {{ category }}
+          </div>
         </div>
       </div>
 
-      <p class="mt-4 text-sm text-white/70 leading-relaxed flex-1">
-        {{ description }}
-      </p>
+      <div class="flex flex-wrap items-center justify-end gap-2">
+        <span v-if="tag" class="badge">{{ tag }}</span>
+        <span v-if="featured" class="badge badge-gold">Featured</span>
+        <span v-if="demo" class="badge badge-green">Demo</span>
+      </div>
+    </div>
 
-      <div class="mt-6 grid grid-cols-2 gap-3">
+    <p class="mt-4 text-sm text-white/70 leading-relaxed line-clamp-3">
+      {{ description }}
+    </p>
+
+    <div class="mt-auto pt-5">
+      <div class="h-px bg-white/10 mb-4" />
+      <div class="flex items-center justify-end gap-3">
         <a
-          class="btn btn-primary w-full"
+          class="btn btn-primary w-full sm:w-auto sm:max-w-[160px]"
           :class="!canVisit ? 'pointer-events-none opacity-60' : ''"
           :href="canVisit ? visitUrl : undefined"
           target="_blank"
           rel="noopener noreferrer"
         >
-          {{ canVisit ? 'Visit Platform' : 'Link soon' }}
+          {{ canVisit ? 'Visit' : 'Link soon' }}
         </a>
-        <NuxtLink class="btn btn-secondary w-full" :to="learnMoreTo">
-          Learn More
+        <NuxtLink class="btn btn-secondary w-full sm:w-auto sm:max-w-[160px]" :to="learnMoreTo">
+          Details
         </NuxtLink>
       </div>
+    </div>
   </div>
 </template>
 
