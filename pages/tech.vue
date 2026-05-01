@@ -30,14 +30,14 @@
           </p>
         </div>
       </MotionInView>
-      <MotionInView :delay="160">
+      <!-- <MotionInView :delay="160">
         <div class="card p-6">
           <div class="text-gold-500 text-sm font-semibold">POS systems</div>
           <p class="mt-3 text-sm text-white/70 leading-relaxed">
             Retail workflows that move fast—pricing, cashier control, receipts and multi-branch operations.
           </p>
         </div>
-      </MotionInView>
+      </MotionInView> -->
       <MotionInView :delay="220">
         <div class="card p-6">
           <div class="text-gold-500 text-sm font-semibold">Automation & custom software</div>

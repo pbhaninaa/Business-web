@@ -42,10 +42,10 @@
           <NuxtLink class="navlink" to="/contact">Contact</NuxtLink>
         </nav>
 
-        <div class="hidden md:flex items-center gap-3">
+        <!-- <div class="hidden md:flex items-center gap-3">
           <NuxtLink to="/products" class="btn btn-secondary">View SaaS</NuxtLink>
           <NuxtLink to="/contact" class="btn btn-primary">Talk to us</NuxtLink>
-        </div>
+        </div> -->
 
         <button
           class="md:hidden btn btn-secondary px-3 py-2"

@@ -217,18 +217,7 @@ export const products = [
     featured: false,
     demo: false
   },
-  {
-    key: 'my-portfolio',
-    icon: '◎',
-    name: 'My Portfolio',
-    category: 'Brand & Presence',
-    description: 'A personal portfolio site to showcase projects, skills, and experience in a clean, professional format.',
-    visitUrl: '#',
-    learnMoreTo: '/products/my-portfolio',
-    bucket: 'done-folder',
-    featured: false,
-    demo: false
-  },
+
   {
     key: 'product-store',
     icon: '▦',

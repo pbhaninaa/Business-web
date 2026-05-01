@@ -19,7 +19,7 @@
             </p>
             <div class="mt-8 flex flex-col gap-3 sm:flex-row">
               <NuxtLink to="#divisions" class="btn btn-primary">Explore Divisions</NuxtLink>
-              <NuxtLink to="/products" class="btn btn-secondary">View SaaS Products</NuxtLink>
+              <NuxtLink to="/products" class="btn btn-secondary">View Products</NuxtLink>
             </div>
             <p class="mt-6 text-sm text-white/60">
               <span class="text-white/80 font-semibold">Tagline:</span>
