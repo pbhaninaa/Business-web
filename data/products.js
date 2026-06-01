@@ -185,10 +185,22 @@ export const products = [
     key: 'lift-club-standalone',
     icon: '▣',
     name: 'Lift Club Standalone',
-    category: 'Fitness & Clubs',
-    description: 'A standalone platform for managing Lift Club operations with secure data, storage, and server-side functions. Includes authentication/OTP flows, admin configuration, and structured workflows for offers/requests and media handling.',
+    category: 'Transport & Mobility',
+    description: 'Rideshare / lift-club platform on Supabase and Vercel: OTP auth, offers and ride requests, commission proofs, private media storage, Edge Functions, and admin feature flags—no Java backend.',
     visitUrl: '#',
     learnMoreTo: '/products/lift-club-standalone',
+    bucket: 'done-folder',
+    featured: false,
+    demo: false
+  },
+  {
+    key: 'dev-management-tool',
+    icon: '≋',
+    name: 'Dev Management Tool',
+    category: 'Developer Productivity',
+    description: 'Browser-based dev queue for bugs, features, stories, and production issues—with sprint goals, standup copy, PR links, and frontend/API deployment checklists. Data stays in local storage; deployable as a static Vercel app.',
+    visitUrl: '#',
+    learnMoreTo: '/products/dev-management-tool',
     bucket: 'done-folder',
     featured: false,
     demo: false
@@ -238,6 +250,18 @@ export const products = [
     description: 'A vehicle services marketplace connecting customers with service providers (mechanics, car wash) plus admin management. Includes user accounts, role-based dashboards, service requests/bookings, tracking, payments support, and reporting features.',
     visitUrl: '#',
     learnMoreTo: '/products/wheel-hub',
+    bucket: 'done-folder',
+    featured: false,
+    demo: false
+  },
+  {
+    key: 'my-portfolio',
+    icon: '◎',
+    name: 'My Portfolio',
+    category: 'Brand & Presence',
+    description: 'Personal portfolio site (Vue 3 + TypeScript) with project showcase and an optional “Ask about me” chat agent—GitHub Pages deployment via Actions.',
+    visitUrl: 'https://pbhaninaa.github.io/my-portfolio/',
+    learnMoreTo: '/products/my-portfolio',
     bucket: 'done-folder',
     featured: false,
     demo: false
