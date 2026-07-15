@@ -157,11 +157,13 @@ onBeforeUnmount(() => {
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, rgb(var(--v-theme-primary)), rgb(var(--v-theme-secondary)));
+  background: linear-gradient(135deg, #0d9488, #0369a1);
   color: white;
+  font-family: var(--font-display);
   font-weight: 800;
   letter-spacing: 0.02em;
   flex-shrink: 0;
+  box-shadow: 0 8px 18px rgba(13, 148, 136, 0.28);
 }
 
 .brand-text {
@@ -172,7 +174,9 @@ onBeforeUnmount(() => {
 }
 
 .brand-text strong {
-  font-size: 0.92rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: -0.03em;
 }
 
 .brand-text small {

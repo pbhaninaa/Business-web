@@ -56,12 +56,14 @@ const platforms = computed(() =>
     </section>
 
     <section class="container-pad pb-10 pb-md-16">
-      <v-card class="pa-6 pa-md-8" variant="flat" border>
-        <div class="text-h6 font-weight-bold mb-2">Want to work with Systems?</div>
-        <p class="text-body-2 text-medium-emphasis mb-5">
+      <v-card class="systems-cta pa-6 pa-md-8" variant="flat">
+        <div class="text-h6 font-weight-bold mb-2 font-display">Want to work with Systems?</div>
+        <p class="text-body-2 mb-5" style="opacity: 0.9">
           Email us about a platform, an integration, or a custom build.
         </p>
-        <v-btn to="/contact" color="primary" block class="contact-cta">Contact SPHILA</v-btn>
+        <v-btn to="/contact" color="white" class="text-primary" block>
+          Contact SPHILA
+        </v-btn>
       </v-card>
     </section>
   </div>
@@ -72,8 +74,15 @@ const platforms = computed(() =>
   max-width: 880px;
 }
 
+.systems-cta {
+  color: #fff !important;
+  border-radius: 24px !important;
+  background: linear-gradient(125deg, #0f766e 0%, #0d9488 45%, #0369a1 100%) !important;
+  box-shadow: 0 20px 40px rgba(15, 54, 61, 0.16);
+}
+
 @media (min-width: 600px) {
-  .contact-cta {
+  .systems-cta .v-btn {
     max-width: 220px;
   }
 }

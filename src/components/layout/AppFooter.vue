@@ -78,10 +78,12 @@ const { enabledPlatforms } = useDivisions()
   border-radius: 14px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, rgb(var(--v-theme-primary)), rgb(var(--v-theme-secondary)));
+  background: linear-gradient(135deg, #0d9488, #0369a1);
   color: white;
+  font-family: var(--font-display);
   font-weight: 800;
   flex-shrink: 0;
+  box-shadow: 0 10px 22px rgba(13, 148, 136, 0.25);
 }
 
 .footer-title {

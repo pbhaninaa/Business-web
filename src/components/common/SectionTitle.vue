@@ -10,8 +10,8 @@ defineProps<{
 <template>
   <div class="section-title" :class="align === 'center' ? 'text-center mx-auto' : ''">
     <div v-if="eyebrow" class="eyebrow">{{ eyebrow }}</div>
-    <h2 class="section-heading font-weight-bold mb-3">{{ title }}</h2>
-    <p v-if="subtitle" class="text-body-2 text-md-body-1 text-medium-emphasis mb-0">{{ subtitle }}</p>
+    <h2 class="section-heading">{{ title }}</h2>
+    <p v-if="subtitle" class="section-sub">{{ subtitle }}</p>
   </div>
 </template>
 
@@ -20,18 +20,31 @@ defineProps<{
   max-width: 760px;
 }
 
-.section-heading {
-  font-size: clamp(1.35rem, 5vw, 2.1rem);
-  line-height: 1.25;
-  overflow-wrap: anywhere;
+.eyebrow {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #0f766e;
+  margin-bottom: 0.75rem;
 }
 
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.7rem;
+.section-heading {
+  font-family: var(--font-display);
   font-weight: 700;
-  color: rgb(var(--v-theme-primary));
-  margin-bottom: 0.65rem;
+  font-size: clamp(1.55rem, 4.8vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+  margin: 0 0 0.85rem;
+  color: #0b1f2a;
+}
+
+.section-sub {
+  margin: 0;
+  color: rgba(11, 31, 42, 0.68);
+  font-size: clamp(0.98rem, 2.6vw, 1.08rem);
+  line-height: 1.6;
 }
 </style>

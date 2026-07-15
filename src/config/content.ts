@@ -57,10 +57,10 @@ export interface GalleryItem {
 }
 
 export const hero = {
-  eyebrow: 'SPHILA Group (Pty) Ltd',
-  title: 'Software platforms that power real operations',
+  eyebrow: 'Group · Systems · Live products',
+  title: 'Platforms that move real work forward',
   subtitle:
-    'SPHILA Systems is live today — MarketPlace, ServiceHub and LendHand. More group divisions will follow as we expand.',
+    'MarketPlace, ServiceHub and LendHand are live now. SPHILA Systems builds software African businesses actually run on.',
   primaryCta: { label: 'View live platforms', to: '/#platforms' },
   secondaryCta: { label: 'Contact us', to: '/contact' },
   image:

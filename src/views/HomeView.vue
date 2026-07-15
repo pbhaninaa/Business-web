@@ -13,74 +13,139 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
 </script>
 
 <template>
-  <div>
+  <div class="home">
     <HeroBanner
+      brand="SPHILA"
       :eyebrow="hero.eyebrow"
       :title="hero.title"
       :subtitle="hero.subtitle"
       :image="hero.image"
     >
       <template #actions>
-        <v-btn href="#platforms" color="primary" size="large" class="mobile-full-btn">View live platforms</v-btn>
-        <v-btn to="/contact" variant="outlined" color="white" size="large" class="mobile-full-btn">Contact us</v-btn>
+        <v-btn href="#platforms" color="primary" size="large" class="hero-btn">
+          View live platforms
+        </v-btn>
+        <v-btn to="/contact" variant="outlined" color="white" size="large" class="hero-btn hero-btn--ghost">
+          Contact us
+        </v-btn>
       </template>
     </HeroBanner>
 
-    <section class="container-pad section-pad">
-      <Reveal>
-        <SectionTitle
-          eyebrow="SPHILA Group"
-          title="Systems first. More divisions as we grow."
-          :subtitle="company.description"
-        />
-        <div class="mt-8 action-row">
-          <v-btn to="/about" color="primary" variant="tonal">About us</v-btn>
-          <v-btn v-if="systems" :to="`/divisions/${systems.slug}`" variant="outlined" color="primary">
-            SPHILA Systems
-          </v-btn>
-        </div>
-      </Reveal>
+    <section class="surface-band">
+      <div class="container-pad section-pad">
+        <Reveal>
+          <SectionTitle
+            eyebrow="SPHILA Group"
+            title="Systems first. More divisions as we grow."
+            :subtitle="company.description"
+          />
+          <div class="mt-8 action-row">
+            <v-btn to="/about" color="primary" size="large">About us</v-btn>
+            <v-btn
+              v-if="systems"
+              :to="`/divisions/${systems.slug}`"
+              variant="outlined"
+              color="primary"
+              size="large"
+            >
+              SPHILA Systems
+            </v-btn>
+          </div>
+        </Reveal>
+      </div>
     </section>
 
-    <section v-if="enabledPlatforms.length" id="platforms" class="container-pad pb-10 pb-md-16">
-      <Reveal>
-        <SectionTitle
-          eyebrow="Live platforms"
-          title="Products you can open today"
-          subtitle="Hosted SPHILA Systems platforms — each link takes you to the live product."
-        />
-        <v-row class="mt-6 mt-md-8">
-          <v-col v-for="p in enabledPlatforms" :key="p.id" cols="12" sm="6" md="4">
-            <PlatformCard :platform="p" />
+    <section v-if="enabledPlatforms.length" id="platforms" class="mesh-band">
+      <div class="container-pad section-pad">
+        <Reveal>
+          <SectionTitle
+            eyebrow="Live platforms"
+            title="Products you can open today"
+            subtitle="Three production systems from SPHILA Systems — tap any one to visit it live."
+          />
+        </Reveal>
+        <v-row class="mt-8 platforms-row">
+          <v-col
+            v-for="(p, i) in enabledPlatforms"
+            :key="p.id"
+            cols="12"
+            sm="6"
+            md="4"
+          >
+            <Reveal :delay="i * 90">
+              <PlatformCard :platform="p" />
+            </Reveal>
           </v-col>
         </v-row>
-      </Reveal>
+      </div>
     </section>
 
-    <section class="container-pad pb-10 pb-md-16">
+    <section class="container-pad pb-12 pb-md-16">
       <Reveal>
-        <v-card class="pa-6 pa-md-10 cta" color="primary">
-          <v-row align="center">
-            <v-col cols="12" md="8">
-              <div class="text-h6 text-md-h4 font-weight-bold mb-2">Need a system built?</div>
-              <p class="mb-0 text-body-2 text-md-body-1" style="opacity: 0.9">
-                Talk to SPHILA Systems about custom software, integrations, or getting started on a live platform.
-              </p>
-            </v-col>
-            <v-col cols="12" md="4" class="d-flex justify-md-end">
-              <v-btn to="/contact" color="white" class="text-primary" size="large" block>
-                Contact us
-              </v-btn>
-            </v-col>
-          </v-row>
-        </v-card>
+        <div class="cta-band">
+          <div class="cta-copy">
+            <div class="cta-title">Need a system built?</div>
+            <p>
+              Talk to SPHILA Systems about a custom build, an integration, or launching on one of our live platforms.
+            </p>
+          </div>
+          <v-btn to="/contact" size="large" class="cta-btn">Contact us</v-btn>
+        </div>
       </Reveal>
     </section>
   </div>
 </template>
 
 <style scoped>
-.cta {
-  color: white !important;
+.hero-btn {
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+}
+
+.hero-btn--ghost {
+  border-width: 1.5px !important;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.cta-band {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.75rem;
+  border-radius: 28px;
+  color: #fff;
+  background:
+    radial-gradient(520px 180px at 100% 0%, rgba(186, 230, 253, 0.28), transparent 55%),
+    linear-gradient(125deg, #0f766e 0%, #0d9488 42%, #0369a1 100%);
+  box-shadow: 0 24px 48px rgba(15, 54, 61, 0.18);
+}
+
+.cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.45rem;
+}
+
+.cta-copy p {
+  margin: 0;
+  max-width: 42rem;
+  opacity: 0.92;
+  line-height: 1.55;
+}
+
+.cta-btn {
+  background: #fff !important;
+  color: #0f766e !important;
+  font-weight: 700 !important;
+}
+
+@media (min-width: 900px) {
+  .cta-band {
+    grid-template-columns: 1fr auto;
+    padding: 2.25rem 2.5rem;
+  }
 }
 </style>
