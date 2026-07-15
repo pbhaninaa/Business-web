@@ -64,7 +64,7 @@ export const hero = {
   primaryCta: { label: 'View live platforms', to: '/#platforms' },
   secondaryCta: { label: 'Contact us', to: '/contact' },
   image:
-    'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=80',
+    'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1800&q=80',
 }
 
 export const stats: StatItem[] = [

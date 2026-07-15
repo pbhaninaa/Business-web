@@ -35,17 +35,20 @@ const platforms = computed(() =>
       <SectionTitle eyebrow="Overview" :title="`About ${division.shortName}`" :subtitle="division.overview" />
     </section>
 
-    <section v-if="platforms.length" id="platforms" class="container-pad pb-10 pb-md-16">
-      <SectionTitle
-        eyebrow="Live platforms"
-        title="Hosted products"
-        subtitle="Open any product below — these are live production systems."
-      />
-      <v-row class="mt-6 mt-md-8">
-        <v-col v-for="p in platforms" :key="p.id" cols="12" sm="6" md="4">
-          <PlatformCard :platform="p" />
-        </v-col>
-      </v-row>
+    <section v-if="platforms.length" id="platforms" class="platforms-band">
+      <div class="platforms-bg" aria-hidden="true" />
+      <div class="container-pad section-pad platforms-content">
+        <SectionTitle
+          eyebrow="Live platforms"
+          title="Hosted products"
+          subtitle="Open any product below — these are live production systems."
+        />
+        <v-row class="mt-6 mt-md-8">
+          <v-col v-for="p in platforms" :key="p.id" cols="12" sm="6" md="4">
+            <PlatformCard :platform="p" />
+          </v-col>
+        </v-row>
+      </div>
     </section>
 
     <section class="container-pad pb-10 pb-md-16">
@@ -72,6 +75,31 @@ const platforms = computed(() =>
 <style scoped>
 .faq-wrap {
   max-width: 880px;
+}
+
+.platforms-band {
+  position: relative;
+  overflow: hidden;
+}
+
+.platforms-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(238, 246, 244, 0.92) 0%,
+      rgba(15, 47, 53, 0.72) 42%,
+      rgba(238, 246, 244, 0.94) 100%
+    ),
+    url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=1800&q=80')
+      center / cover no-repeat;
+}
+
+.platforms-content {
+  position: relative;
+  z-index: 1;
 }
 
 .systems-cta {
