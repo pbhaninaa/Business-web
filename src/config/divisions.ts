@@ -67,7 +67,7 @@ export const divisions: Record<DivisionKey, DivisionDefinition> = {
     description:
       'Software, SaaS, cloud, automation and cybersecurity solutions — including live platforms MarketPlace, ServiceHub and LendHand.',
     overview:
-      'SPHILA Systems builds and operates digital platforms for African businesses. Our live suite includes MarketPlace (agriculture commerce), ServiceHub (vehicle services) and LendHand (micro-lending), alongside custom software, cloud, automation and cybersecurity consulting.',
+      'SPHILA Systems builds and operates digital platforms for African businesses. Our live suite includes MarketPlace (agriculture commerce), ServiceHub (local services marketplace) and LendHand (micro-lending), alongside custom software, cloud, automation and cybersecurity consulting.',
     heroImage:
       'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80',
     featuredImage:
