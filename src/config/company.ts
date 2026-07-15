@@ -1,3 +1,5 @@
+import logoUrl from '@/assets/logo.png'
+
 export const company = {
   legalName: 'SPHILA Group (Pty) Ltd',
   shortName: 'SPHILA',
@@ -5,7 +7,7 @@ export const company = {
   description:
     'SPHILA Group builds and hosts digital platforms for African businesses. SPHILA Systems is live today with MarketPlace, ServiceHub and LendHand.',
   logoText: 'SPHILA',
-  logo: '/logo.png',
+  logo: logoUrl,
   foundedYear: 2018,
   address: {
     line1: 'Johannesburg, Gauteng',
