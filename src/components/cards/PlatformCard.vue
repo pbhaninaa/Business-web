@@ -1,18 +1,50 @@
 <script setup lang="ts">
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 import type { HostedPlatform } from '@/config/platforms'
 
 defineProps<{
   platform: HostedPlatform
 }>()
+
+const card = ref<HTMLElement | null>(null)
+const reduceMotion =
+  typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+function onMove(e: MouseEvent) {
+  if (reduceMotion || !card.value || window.matchMedia('(hover: none)').matches) return
+  const rect = card.value.getBoundingClientRect()
+  const x = (e.clientX - rect.left) / rect.width
+  const y = (e.clientY - rect.top) / rect.height
+  const rotY = (x - 0.5) * 14
+  const rotX = (0.5 - y) * 10
+  card.value.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-4px)`
+}
+
+function onLeave() {
+  if (!card.value) return
+  card.value.style.transform = ''
+}
+
+onMounted(() => {
+  card.value?.addEventListener('mousemove', onMove)
+  card.value?.addEventListener('mouseleave', onLeave)
+})
+
+onBeforeUnmount(() => {
+  card.value?.removeEventListener('mousemove', onMove)
+  card.value?.removeEventListener('mouseleave', onLeave)
+})
 </script>
 
 <template>
   <a
+    ref="card"
     class="platform-card"
     :href="platform.url"
     target="_blank"
     rel="noopener noreferrer"
   >
+    <div class="platform-shine" aria-hidden="true" />
     <div class="platform-top">
       <div class="platform-icon" aria-hidden="true">
         <v-icon :icon="platform.icon" size="26" />
@@ -41,16 +73,31 @@ defineProps<{
   border-radius: 22px;
   color: inherit;
   background:
-    linear-gradient(165deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.72)),
+    linear-gradient(165deg, rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.74)),
     linear-gradient(135deg, rgba(13, 148, 136, 0.08), rgba(3, 105, 161, 0.06));
   border: 1px solid rgba(15, 118, 110, 0.14);
-  box-shadow: 0 18px 40px rgba(15, 54, 61, 0.08);
+  box-shadow:
+    0 18px 40px rgba(15, 54, 61, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.7) inset;
   transition:
-    transform 0.28s var(--sphila-ease),
+    transform 0.18s var(--sphila-ease),
     border-color 0.28s ease,
     box-shadow 0.28s ease;
   position: relative;
   overflow: hidden;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.platform-shine {
+  position: absolute;
+  inset: -40% auto auto -30%;
+  width: 60%;
+  height: 80%;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.55), transparent 60%);
+  transform: rotate(18deg);
+  opacity: 0.45;
+  pointer-events: none;
 }
 
 .platform-card::before {
@@ -67,6 +114,7 @@ defineProps<{
   justify-content: space-between;
   gap: 0.75rem;
   margin-bottom: 1.15rem;
+  transform: translateZ(24px);
 }
 
 .platform-icon {
@@ -77,6 +125,7 @@ defineProps<{
   place-items: center;
   color: #0f766e;
   background: linear-gradient(145deg, rgba(13, 148, 136, 0.16), rgba(3, 105, 161, 0.12));
+  box-shadow: 0 10px 20px rgba(13, 148, 136, 0.15);
 }
 
 .live-dot {
@@ -107,6 +156,7 @@ defineProps<{
   line-height: 1.2;
   letter-spacing: -0.03em;
   overflow-wrap: anywhere;
+  transform: translateZ(18px);
 }
 
 .platform-cat {
@@ -114,6 +164,7 @@ defineProps<{
   font-size: 0.8rem;
   font-weight: 600;
   color: rgba(15, 54, 61, 0.55);
+  transform: translateZ(14px);
 }
 
 .platform-desc {
@@ -122,6 +173,7 @@ defineProps<{
   font-size: 0.94rem;
   line-height: 1.55;
   flex: 1;
+  transform: translateZ(10px);
 }
 
 .platform-cta {
@@ -131,13 +183,15 @@ defineProps<{
   margin-top: auto;
   font-weight: 700;
   color: #0f766e;
+  transform: translateZ(22px);
 }
 
 @media (hover: hover) {
   .platform-card:hover {
-    transform: translateY(-6px);
     border-color: rgba(13, 148, 136, 0.35);
-    box-shadow: 0 28px 50px rgba(15, 54, 61, 0.14);
+    box-shadow:
+      0 28px 50px rgba(15, 54, 61, 0.16),
+      0 1px 0 rgba(255, 255, 255, 0.75) inset;
   }
 
   .platform-card:hover .platform-cta {

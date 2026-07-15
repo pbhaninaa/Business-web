@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import HeroScene3D from '@/components/common/HeroScene3D.vue'
+
 defineProps<{
   eyebrow?: string
   title: string
@@ -6,6 +8,7 @@ defineProps<{
   image?: string
   minHeight?: string | number
   brand?: string
+  showScene?: boolean
 }>()
 </script>
 
@@ -14,6 +17,7 @@ defineProps<{
     <div class="hero-bg" :style="image ? { backgroundImage: `url(${image})` } : undefined" />
     <div class="hero-wash" />
     <div class="hero-grain" aria-hidden="true" />
+    <HeroScene3D v-if="showScene !== false" />
     <div class="container-pad hero-content">
       <div class="hero-copy">
         <div class="brand-lockup">{{ brand || 'SPHILA' }}</div>
@@ -53,14 +57,16 @@ defineProps<{
 .hero-wash {
   position: absolute;
   inset: 0;
+  z-index: 0;
   background:
-    linear-gradient(115deg, rgba(8, 47, 53, 0.78) 0%, rgba(8, 47, 53, 0.35) 42%, rgba(3, 60, 90, 0.55) 100%),
-    linear-gradient(180deg, rgba(15, 23, 42, 0.18) 0%, rgba(15, 23, 42, 0.72) 100%);
+    linear-gradient(115deg, rgba(8, 47, 53, 0.82) 0%, rgba(8, 47, 53, 0.42) 38%, rgba(3, 60, 90, 0.35) 68%, rgba(3, 60, 90, 0.55) 100%),
+    linear-gradient(180deg, rgba(15, 23, 42, 0.12) 0%, rgba(15, 23, 42, 0.72) 100%);
 }
 
 .hero-grain {
   position: absolute;
   inset: 0;
+  z-index: 0;
   opacity: 0.18;
   pointer-events: none;
   background-image: radial-gradient(rgba(255, 255, 255, 0.35) 0.6px, transparent 0.7px);
@@ -70,7 +76,7 @@ defineProps<{
 
 .hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: 100%;
   padding-top: calc(5rem + env(safe-area-inset-top, 0px));
   padding-bottom: calc(2.75rem + env(safe-area-inset-bottom, 0px));
@@ -111,6 +117,7 @@ defineProps<{
   line-height: 1.12;
   overflow-wrap: anywhere;
   animation: rise-in 0.95s var(--sphila-ease) 0.14s both;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
 .hero-sub {
@@ -152,6 +159,10 @@ defineProps<{
 
   .hero-content {
     padding-block: 6rem 4.5rem;
+  }
+
+  .hero-copy {
+    max-width: 52%;
   }
 }
 

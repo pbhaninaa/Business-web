@@ -108,6 +108,10 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
   background: rgba(255, 255, 255, 0.08) !important;
 }
 
+.platforms-row {
+  perspective: 1200px;
+}
+
 .cta-band {
   display: grid;
   gap: 1.25rem;
@@ -115,10 +119,27 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
   padding: 1.75rem;
   border-radius: 28px;
   color: #fff;
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
   background:
     radial-gradient(520px 180px at 100% 0%, rgba(186, 230, 253, 0.28), transparent 55%),
     linear-gradient(125deg, #0f766e 0%, #0d9488 42%, #0369a1 100%);
   box-shadow: 0 24px 48px rgba(15, 54, 61, 0.18);
+}
+
+.cta-band::after {
+  content: '';
+  position: absolute;
+  right: -30px;
+  top: -40px;
+  width: 180px;
+  height: 180px;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.02));
+  transform: rotateX(48deg) rotateZ(-24deg);
+  pointer-events: none;
 }
 
 .cta-title {
