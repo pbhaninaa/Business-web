@@ -5,6 +5,7 @@ export const company = {
   description:
     'SPHILA Group builds and hosts digital platforms for African businesses. SPHILA Systems is live today with MarketPlace, ServiceHub and LendHand.',
   logoText: 'SPHILA',
+  logo: '/logo.png',
   foundedYear: 2018,
   address: {
     line1: 'Johannesburg, Gauteng',

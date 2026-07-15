@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import HeroScene3D from '@/components/common/HeroScene3D.vue'
+import { company } from '@/config/company'
 
 defineProps<{
   eyebrow?: string
@@ -20,7 +21,7 @@ defineProps<{
     <HeroScene3D v-if="showScene !== false" />
     <div class="container-pad hero-content">
       <div class="hero-copy">
-        <div class="brand-lockup">{{ brand || 'SPHILA' }}</div>
+        <img class="brand-lockup" :src="company.logo" :alt="brand || company.shortName" width="320" height="106" />
         <div v-if="eyebrow" class="eyebrow">{{ eyebrow }}</div>
         <h1 class="hero-title mb-3 mb-md-4">{{ title }}</h1>
         <p v-if="subtitle" class="hero-sub mb-6 mb-md-8">{{ subtitle }}</p>
@@ -87,16 +88,12 @@ defineProps<{
 }
 
 .brand-lockup {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(2.4rem, 10vw, 5.5rem);
-  line-height: 0.92;
-  letter-spacing: -0.045em;
-  margin-bottom: 1rem;
-  background: linear-gradient(120deg, #ffffff 20%, #99f6e4 55%, #bae6fd 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  display: block;
+  width: min(320px, 78vw);
+  height: auto;
+  margin-bottom: 1.15rem;
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
   animation: rise-in 0.9s var(--sphila-ease) both;
 }
 

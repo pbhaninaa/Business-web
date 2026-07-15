@@ -18,20 +18,26 @@ export default defineConfig({
     vuetify({ autoImport: true }),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg'],
+      includeAssets: ['favicon.png', 'logo.png', 'apple-touch-icon.png'],
       manifest: {
         name: 'SPHILA Group (Pty) Ltd',
         short_name: 'SPHILA',
-        description: 'SPHILA Group — Security, Systems, Stay & Defence',
+        description: 'SPHILA Group — software platforms that power African business operations',
         theme_color: '#0d9488',
-        background_color: '#f1f5f9',
+        background_color: '#e8e8e8',
         display: 'standalone',
         start_url: base,
         icons: [
           {
-            src: 'favicon.svg',
-            sizes: 'any',
-            type: 'image/svg+xml',
+            src: 'icon-192.png',
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any',
+          },
+          {
+            src: 'icon-512.png',
+            sizes: '512x512',
+            type: 'image/png',
             purpose: 'any maskable',
           },
         ],

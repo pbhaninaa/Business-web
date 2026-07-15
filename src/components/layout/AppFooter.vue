@@ -11,8 +11,8 @@ const { enabledPlatforms } = useDivisions()
     <div class="container-pad section-pad">
       <v-row>
         <v-col cols="12" md="5">
-          <div class="d-flex align-center ga-3 mb-3">
-            <span class="brand-mark">SG</span>
+          <div class="footer-brand mb-3">
+            <img class="brand-logo" :src="company.logo" alt="SPHILA Group" width="200" height="66" />
             <div>
               <div class="text-h6 font-weight-bold">{{ company.legalName }}</div>
               <div class="text-body-2 text-medium-emphasis">{{ company.tagline }}</div>
@@ -72,18 +72,20 @@ const { enabledPlatforms } = useDivisions()
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-.brand-mark {
-  width: 44px;
-  height: 44px;
-  border-radius: 14px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, #0d9488, #0369a1);
-  color: white;
-  font-family: var(--font-display);
-  font-weight: 800;
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brand-logo {
+  height: 52px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  border-radius: 10px;
   flex-shrink: 0;
-  box-shadow: 0 10px 22px rgba(13, 148, 136, 0.25);
+  box-shadow: 0 10px 22px rgba(13, 148, 136, 0.12);
 }
 
 .footer-title {
