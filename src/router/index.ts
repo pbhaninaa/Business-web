@@ -28,52 +28,7 @@ const router = createRouter({
           component: () => import('@/views/AboutView.vue'),
           meta: {
             title: 'About',
-            description: `About ${company.legalName} — diversified operations across security, systems, hospitality and defence.`,
-          },
-        },
-        {
-          path: 'services',
-          name: 'services',
-          component: () => import('@/views/ServicesView.vue'),
-          meta: {
-            title: 'Services',
-            description: 'Browse SPHILA Group services across enabled divisions.',
-          },
-        },
-        {
-          path: 'projects',
-          name: 'projects',
-          component: () => import('@/views/ProjectsView.vue'),
-          meta: {
-            title: 'Projects',
-            description: 'Featured SPHILA Group projects and delivery highlights.',
-          },
-        },
-        {
-          path: 'gallery',
-          name: 'gallery',
-          component: () => import('@/views/GalleryView.vue'),
-          meta: {
-            title: 'Gallery',
-            description: 'Gallery of SPHILA Group projects, events and operations.',
-          },
-        },
-        {
-          path: 'careers',
-          name: 'careers',
-          component: () => import('@/views/CareersView.vue'),
-          meta: {
-            title: 'Careers',
-            description: 'Join SPHILA Group — vacancies across our divisions.',
-          },
-        },
-        {
-          path: 'news',
-          name: 'news',
-          component: () => import('@/views/NewsView.vue'),
-          meta: {
-            title: 'News',
-            description: 'News and insights from SPHILA Group.',
+            description: `About ${company.legalName} — SPHILA Systems platforms for African businesses.`,
           },
         },
         {
@@ -82,34 +37,7 @@ const router = createRouter({
           component: () => import('@/views/ContactView.vue'),
           meta: {
             title: 'Contact',
-            description: 'Contact SPHILA Group — phone, email, WhatsApp and map.',
-          },
-        },
-        {
-          path: 'quote',
-          name: 'quote',
-          component: () => import('@/views/QuoteView.vue'),
-          meta: {
-            title: 'Request Quote',
-            description: 'Request a quote from SPHILA Group for your required division and service.',
-          },
-        },
-        {
-          path: 'search',
-          name: 'search',
-          component: () => import('@/views/SearchView.vue'),
-          meta: {
-            title: 'Search',
-            description: 'Search SPHILA Group pages, services and news.',
-          },
-        },
-        {
-          path: 'portal',
-          name: 'portal',
-          component: () => import('@/views/PortalView.vue'),
-          meta: {
-            title: 'Client Portal',
-            description: 'SPHILA client portal access.',
+            description: 'Contact SPHILA Group by email.',
           },
         },
         {
@@ -127,6 +55,15 @@ const router = createRouter({
             description: 'SPHILA Group division landing page.',
           },
         },
+        // Retired stub pages — keep old URLs from breaking
+        { path: 'services', redirect: '/divisions/systems' },
+        { path: 'projects', redirect: '/' },
+        { path: 'gallery', redirect: '/' },
+        { path: 'careers', redirect: '/contact' },
+        { path: 'news', redirect: '/' },
+        { path: 'quote', redirect: '/contact' },
+        { path: 'search', redirect: '/' },
+        { path: 'portal', redirect: '/' },
       ],
     },
     {
@@ -149,9 +86,8 @@ router.beforeEach((to) => {
   return true
 })
 
-/** Optional sitemap helper for debugging / future SEO tooling. */
 export function getSitemapPaths() {
-  const staticPaths = ['/', '/about', '/services', '/projects', '/gallery', '/careers', '/news', '/contact', '/quote', '/search', '/portal']
+  const staticPaths = ['/', '/about', '/contact']
   const divisionPaths = getEnabledDivisions().map((d) => `/divisions/${d.slug}`)
   return [...staticPaths, ...divisionPaths]
 }

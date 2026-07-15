@@ -61,8 +61,8 @@ export const hero = {
   title: 'Software platforms that power real operations',
   subtitle:
     'SPHILA Systems is live today — MarketPlace, ServiceHub and LendHand. More group divisions will follow as we expand.',
-  primaryCta: { label: 'Request a Quote', to: '/quote' },
-  secondaryCta: { label: 'View live platforms', to: '/#platforms' },
+  primaryCta: { label: 'View live platforms', to: '/#platforms' },
+  secondaryCta: { label: 'Contact us', to: '/contact' },
   image:
     'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=80',
 }
