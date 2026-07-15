@@ -53,6 +53,7 @@ const { enabledPlatforms } = useDivisions()
 <style scoped>
 a {
   color: inherit;
+  overflow-wrap: anywhere;
 }
 a:hover {
   color: rgb(var(--v-theme-primary));

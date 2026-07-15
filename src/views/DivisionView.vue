@@ -35,34 +35,46 @@ const platforms = computed(() =>
       <SectionTitle eyebrow="Overview" :title="`About ${division.shortName}`" :subtitle="division.overview" />
     </section>
 
-    <section v-if="platforms.length" id="platforms" class="container-pad pb-16">
+    <section v-if="platforms.length" id="platforms" class="container-pad pb-10 pb-md-16">
       <SectionTitle
         eyebrow="Live platforms"
         title="Hosted products"
         subtitle="Open any product below — these are live production systems."
       />
-      <v-row class="mt-8">
-        <v-col v-for="p in platforms" :key="p.id" cols="12" md="4">
+      <v-row class="mt-6 mt-md-8">
+        <v-col v-for="p in platforms" :key="p.id" cols="12" sm="6" md="4">
           <PlatformCard :platform="p" />
         </v-col>
       </v-row>
     </section>
 
-    <section class="container-pad pb-16">
+    <section class="container-pad pb-10 pb-md-16">
       <SectionTitle eyebrow="FAQs" title="Common questions" />
-      <div class="mt-6" style="max-width: 880px">
+      <div class="mt-6 faq-wrap">
         <FAQAccordion :items="division.faqs" />
       </div>
     </section>
 
-    <section class="container-pad pb-16">
-      <v-card class="pa-8" variant="flat" border>
+    <section class="container-pad pb-10 pb-md-16">
+      <v-card class="pa-6 pa-md-8" variant="flat" border>
         <div class="text-h6 font-weight-bold mb-2">Want to work with Systems?</div>
         <p class="text-body-2 text-medium-emphasis mb-5">
           Email us about a platform, an integration, or a custom build.
         </p>
-        <v-btn to="/contact" color="primary">Contact SPHILA</v-btn>
+        <v-btn to="/contact" color="primary" block class="contact-cta">Contact SPHILA</v-btn>
       </v-card>
     </section>
   </div>
 </template>
+
+<style scoped>
+.faq-wrap {
+  max-width: 880px;
+}
+
+@media (min-width: 600px) {
+  .contact-cta {
+    max-width: 220px;
+  }
+}
+</style>

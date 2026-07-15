@@ -25,7 +25,7 @@ function submit() {
 </script>
 
 <template>
-  <v-card class="pa-6 pa-md-8" variant="flat" border>
+  <v-card class="pa-4 pa-sm-6 pa-md-8" variant="flat" border>
     <div class="text-h6 font-weight-bold mb-2">Send a message</div>
     <p class="text-body-2 text-medium-emphasis mb-6">
       Opens your email app with the message ready to send to {{ company.contacts.email }}.
@@ -37,9 +37,17 @@ function submit() {
         <v-col cols="12" md="6"><v-text-field v-model="phone" label="Phone (optional)" /></v-col>
         <v-col cols="12"><v-textarea v-model="message" label="Message" rows="4" required /></v-col>
       </v-row>
-      <v-btn type="submit" color="primary" size="large" prepend-icon="mdi-email-fast-outline">
+      <v-btn type="submit" color="primary" size="large" block prepend-icon="mdi-email-fast-outline" class="submit-btn">
         Open email to send
       </v-btn>
     </v-form>
   </v-card>
 </template>
+
+<style scoped>
+@media (min-width: 600px) {
+  .submit-btn {
+    max-width: 280px;
+  }
+}
+</style>

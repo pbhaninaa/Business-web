@@ -134,45 +134,59 @@ onBeforeUnmount(() => {
 }
 
 .nav-inner {
-  min-height: 72px;
+  min-height: 64px;
   display: flex;
   align-items: center;
-  gap: 1rem;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: env(safe-area-inset-top, 0px);
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.65rem;
   color: inherit;
-  flex-shrink: 0;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .brand-mark {
-  width: 42px;
-  height: 42px;
-  border-radius: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
   display: grid;
   place-items: center;
   background: linear-gradient(135deg, rgb(var(--v-theme-primary)), rgb(var(--v-theme-secondary)));
   color: white;
   font-weight: 800;
   letter-spacing: 0.02em;
+  flex-shrink: 0;
 }
 
 .brand-text {
   display: flex;
   flex-direction: column;
   line-height: 1.1;
+  min-width: 0;
 }
 
 .brand-text strong {
-  font-size: 0.95rem;
+  font-size: 0.92rem;
 }
 
 .brand-text small {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   opacity: 0.65;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 380px) {
+  .brand-text small {
+    display: none;
+  }
 }
 
 .nav-links {
@@ -208,11 +222,14 @@ onBeforeUnmount(() => {
 .mobile-panel {
   border-top: 1px solid rgba(148, 163, 184, 0.2);
   background: rgb(var(--v-theme-surface));
+  max-height: min(70vh, 480px);
+  overflow-y: auto;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 .mobile-link {
   display: block;
-  padding: 0.7rem 0;
+  padding: 0.85rem 0;
   color: inherit;
   font-weight: 600;
   border-bottom: 1px solid rgba(148, 163, 184, 0.12);

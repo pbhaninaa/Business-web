@@ -69,6 +69,7 @@ const { enabledPlatforms } = useDivisions()
 .app-footer {
   background: rgb(var(--v-theme-surface));
   border-top: 1px solid rgba(148, 163, 184, 0.2);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 .brand-mark {
