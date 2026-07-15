@@ -8,15 +8,12 @@ export interface NavItem {
 }
 
 /**
- * Lean nav — only pages that are live and useful right now.
- * Stub surfaces (portal, careers, news, gallery, projects) stay out of the UI.
+ * Lean nav — brand acts as Home. Contact is the action CTA only.
  */
 export const primaryNav: NavItem[] = [
-  { label: 'Home', to: '/', exact: true },
   { label: 'About', to: '/about' },
   { label: 'Systems', to: '/divisions/systems' },
   { label: 'Platforms', to: '/#platforms' },
-  { label: 'Contact', to: '/contact' },
 ]
 
 export const actionNav: NavItem[] = [
