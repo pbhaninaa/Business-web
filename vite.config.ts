@@ -4,8 +4,12 @@ import vuetify from 'vite-plugin-vuetify'
 import { VitePWA } from 'vite-plugin-pwa'
 import { fileURLToPath, URL } from 'node:url'
 
-// GitHub Pages project site: https://pbhaninaa.github.io/Business-web/
-const base = process.env.DEPLOY_ENV === 'gh-pages' ? '/Business-web/' : '/'
+// Custom domain: https://www.sphilagroup.com
+// Project Pages fallback stays at https://pbhaninaa.github.io/Business-web/
+const base =
+  process.env.DEPLOY_ENV === 'gh-pages' && process.env.PAGES_BASE === 'project'
+    ? '/Business-web/'
+    : '/'
 
 export default defineConfig({
   base,
