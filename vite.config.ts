@@ -4,7 +4,11 @@ import vuetify from 'vite-plugin-vuetify'
 import { VitePWA } from 'vite-plugin-pwa'
 import { fileURLToPath, URL } from 'node:url'
 
+// GitHub Pages project site: https://pbhaninaa.github.io/Business-web/
+const base = process.env.DEPLOY_ENV === 'gh-pages' ? '/Business-web/' : '/'
+
 export default defineConfig({
+  base,
   plugins: [
     vue(),
     vuetify({ autoImport: true }),
@@ -18,7 +22,7 @@ export default defineConfig({
         theme_color: '#0d9488',
         background_color: '#f1f5f9',
         display: 'standalone',
-        start_url: '/',
+        start_url: base,
         icons: [
           {
             src: 'favicon.svg',
