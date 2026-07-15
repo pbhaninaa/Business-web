@@ -61,7 +61,7 @@ export const hero = {
   title: 'Platforms that move real work forward',
   subtitle:
     'MarketPlace, ServiceHub and LendHand are live now. SPHILA Systems builds software African businesses actually run on.',
-  primaryCta: { label: 'View live platforms', to: '/#platforms' },
+  primaryCta: { label: 'View live platforms', to: '/platforms' },
   secondaryCta: { label: 'Contact us', to: '/contact' },
   image:
     'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1800&q=80',

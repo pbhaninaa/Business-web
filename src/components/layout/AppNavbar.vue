@@ -17,26 +17,12 @@ function onScroll() {
 }
 
 function isActive(item: { to: string; exact?: boolean }) {
-  if (item.to.includes('#')) {
-    return route.path === '/' && (route.hash === '#platforms' || item.to.endsWith('#platforms'))
-  }
   if (item.exact) return route.path === item.to
   return route.path === item.to || route.path.startsWith(`${item.to}/`)
 }
 
 function goTo(item: { to: string }) {
   mobileOpen.value = false
-  if (item.to.includes('#')) {
-    const hash = item.to.slice(item.to.indexOf('#'))
-    if (route.path === '/') {
-      router.replace({ hash })
-      const el = document.querySelector(hash)
-      el?.scrollIntoView({ behavior: 'smooth' })
-    } else {
-      router.push({ path: '/', hash })
-    }
-    return
-  }
   router.push(item.to)
 }
 

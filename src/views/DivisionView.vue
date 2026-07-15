@@ -26,7 +26,7 @@ const platforms = computed(() =>
       :image="division.heroImage"
     >
       <template #actions>
-        <v-btn href="#platforms" color="primary" size="large">Live platforms</v-btn>
+        <v-btn to="/platforms" color="primary" size="large">Live platforms</v-btn>
         <v-btn to="/contact" variant="outlined" color="white" size="large">Contact</v-btn>
       </template>
     </HeroBanner>
@@ -35,7 +35,7 @@ const platforms = computed(() =>
       <SectionTitle eyebrow="Overview" :title="`About ${division.shortName}`" :subtitle="division.overview" />
     </section>
 
-    <section v-if="platforms.length" id="platforms" class="container-pad pb-10 pb-md-16">
+    <section v-if="platforms.length" class="container-pad pb-10 pb-md-16">
       <SectionTitle
         eyebrow="Live platforms"
         title="Hosted products"

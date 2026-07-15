@@ -13,7 +13,7 @@ export interface NavItem {
 export const primaryNav: NavItem[] = [
   { label: 'About', to: '/about' },
   { label: 'Systems', to: '/divisions/systems' },
-  { label: 'Platforms', to: '/#platforms' },
+  { label: 'Platforms', to: '/platforms' },
 ]
 
 export const actionNav: NavItem[] = [
@@ -23,6 +23,6 @@ export const actionNav: NavItem[] = [
 export const footerNav: NavItem[] = [
   { label: 'About', to: '/about' },
   { label: 'Systems', to: '/divisions/systems' },
-  { label: 'Live platforms', to: '/#platforms' },
+  { label: 'Live platforms', to: '/platforms' },
   { label: 'Contact', to: '/contact' },
 ]

@@ -4,8 +4,7 @@ import { company } from '@/config/company'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  scrollBehavior(to) {
-    if (to.hash) return { el: to.hash, behavior: 'smooth' }
+  scrollBehavior() {
     return { top: 0 }
   },
   routes: [
@@ -29,6 +28,16 @@ const router = createRouter({
           meta: {
             title: 'About',
             description: `About ${company.legalName} — SPHILA Systems platforms for African businesses.`,
+          },
+        },
+        {
+          path: 'platforms',
+          name: 'platforms',
+          component: () => import('@/views/PlatformsView.vue'),
+          meta: {
+            title: 'Platforms',
+            description:
+              'Live SPHILA Systems platforms — MarketPlace, ServiceHub and LendHand.',
           },
         },
         {
@@ -87,7 +96,7 @@ router.beforeEach((to) => {
 })
 
 export function getSitemapPaths() {
-  const staticPaths = ['/', '/about', '/contact']
+  const staticPaths = ['/', '/about', '/platforms', '/contact']
   const divisionPaths = getEnabledDivisions().map((d) => `/divisions/${d.slug}`)
   return [...staticPaths, ...divisionPaths]
 }

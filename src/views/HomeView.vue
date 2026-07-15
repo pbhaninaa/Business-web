@@ -22,7 +22,7 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
       :image="hero.image"
     >
       <template #actions>
-        <v-btn href="#platforms" color="primary" size="large" class="hero-btn">
+        <v-btn to="/platforms" color="primary" size="large" class="hero-btn">
           View live platforms
         </v-btn>
         <v-btn to="/contact" variant="outlined" color="white" size="large" class="hero-btn hero-btn--ghost">
@@ -55,9 +55,8 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
       </div>
     </section>
 
-    <section v-if="enabledPlatforms.length" id="platforms" class="mesh-band platforms-band">
-      <div class="platforms-bg" aria-hidden="true" />
-      <div class="container-pad section-pad platforms-content">
+    <section v-if="enabledPlatforms.length" class="mesh-band">
+      <div class="container-pad section-pad">
         <Reveal>
           <SectionTitle
             eyebrow="Live platforms"
@@ -111,30 +110,6 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
 
 .platforms-row {
   perspective: 1200px;
-}
-
-.platforms-band {
-  position: relative;
-}
-
-.platforms-bg {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background:
-    linear-gradient(
-      180deg,
-      rgba(238, 246, 244, 0.92) 0%,
-      rgba(15, 47, 53, 0.72) 42%,
-      rgba(238, 246, 244, 0.94) 100%
-    ),
-    url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=1800&q=80')
-      center / cover no-repeat;
-}
-
-.platforms-content {
-  position: relative;
-  z-index: 1;
 }
 
 .cta-band {
