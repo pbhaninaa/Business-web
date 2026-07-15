@@ -32,9 +32,9 @@ export const hostedPlatforms: HostedPlatform[] = [
     name: 'SPHILA ServiceHub',
     shortName: 'ServiceHub',
     description:
-      'Vehicle services marketplace connecting clients with mechanics and car wash providers — bookings, payments, tracking and provider operations.',
+      'Services marketplace connecting clients with local providers — bookings, payments, tracking and provider operations across trades and service categories.',
     url: 'https://www.servicehub.sphilagroup.com/',
-    icon: 'mdi-car-wrench',
+    icon: 'mdi-handshake-outline',
     divisionKey: 'systems',
     category: 'Operations',
   },
