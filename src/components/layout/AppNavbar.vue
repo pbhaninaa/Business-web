@@ -66,7 +66,11 @@ onBeforeUnmount(() => {
   <header class="app-nav" :class="{ 'app-nav--scrolled': scrolled, 'app-nav--open': mobileOpen }">
     <div class="container-pad nav-inner">
       <RouterLink to="/" class="brand" aria-label="SPHILA Group home">
-        <img class="brand-logo" :src="company.logo" alt="SPHILA Group" width="168" height="56" />
+        <img class="brand-logo" :src="company.logoCircle" alt="" width="44" height="44" />
+        <span class="brand-text">
+          <strong>{{ company.shortName }}</strong>
+          <small>Group</small>
+        </span>
       </RouterLink>
 
       <nav class="nav-pill d-none d-lg-flex" aria-label="Primary">
@@ -190,18 +194,43 @@ onBeforeUnmount(() => {
 .brand {
   display: inline-flex;
   align-items: center;
+  gap: 0.7rem;
   color: inherit;
   justify-self: start;
   min-width: 0;
 }
 
 .brand-logo {
+  width: 44px;
   height: 44px;
-  width: auto;
-  max-width: min(168px, 42vw);
-  object-fit: contain;
+  border-radius: 50%;
+  object-fit: cover;
   display: block;
-  border-radius: 8px;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.22);
+  background: #e6e6e6;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  min-width: 0;
+}
+
+.brand-text strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.brand-text small {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(11, 31, 42, 0.5);
 }
 
 .nav-pill {

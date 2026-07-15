@@ -12,7 +12,7 @@ const { enabledPlatforms } = useDivisions()
       <v-row>
         <v-col cols="12" md="5">
           <div class="footer-brand mb-3">
-            <img class="brand-logo" :src="company.logo" alt="SPHILA Group" width="200" height="66" />
+            <img class="brand-logo" :src="company.logoCircle" alt="" width="52" height="52" />
             <div>
               <div class="text-h6 font-weight-bold">{{ company.legalName }}</div>
               <div class="text-body-2 text-medium-emphasis">{{ company.tagline }}</div>
@@ -79,13 +79,13 @@ const { enabledPlatforms } = useDivisions()
 }
 
 .brand-logo {
+  width: 52px;
   height: 52px;
-  width: auto;
-  max-width: 180px;
-  object-fit: contain;
-  border-radius: 10px;
+  border-radius: 50%;
+  object-fit: cover;
   flex-shrink: 0;
-  box-shadow: 0 10px 22px rgba(13, 148, 136, 0.12);
+  background: #e6e6e6;
+  box-shadow: 0 10px 22px rgba(13, 148, 136, 0.18);
 }
 
 .footer-title {

@@ -21,7 +21,7 @@ defineProps<{
     <HeroScene3D v-if="showScene !== false" />
     <div class="container-pad hero-content">
       <div class="hero-copy">
-        <img class="brand-lockup" :src="company.logo" :alt="brand || company.shortName" width="320" height="106" />
+        <img class="brand-lockup" :src="company.logoCircle" :alt="brand || company.shortName" width="112" height="112" />
         <div v-if="eyebrow" class="eyebrow">{{ eyebrow }}</div>
         <h1 class="hero-title mb-3 mb-md-4">{{ title }}</h1>
         <p v-if="subtitle" class="hero-sub mb-6 mb-md-8">{{ subtitle }}</p>
@@ -89,10 +89,12 @@ defineProps<{
 
 .brand-lockup {
   display: block;
-  width: min(320px, 78vw);
-  height: auto;
+  width: clamp(88px, 22vw, 120px);
+  height: clamp(88px, 22vw, 120px);
   margin-bottom: 1.15rem;
-  border-radius: 14px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e6e6e6;
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
   animation: rise-in 0.9s var(--sphila-ease) both;
 }
