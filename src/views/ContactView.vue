@@ -16,7 +16,7 @@ const { enabledPlatforms } = useDivisions()
           <div class="eyebrow">Contact</div>
           <h1 class="hero-title">Let’s talk Systems</h1>
           <p class="hero-sub">
-            Questions about MarketPlace, ServiceHub, LendHand, or a custom build — we’ll get back to you.
+            Questions about MarketPlace, ServiceHub, LendHand, ProductStore, or a custom build — we’ll get back to you.
           </p>
         </Reveal>
       </div>

@@ -61,7 +61,7 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
           <SectionTitle
             eyebrow="Live platforms"
             title="Products you can open today"
-            subtitle="Three production systems from SPHILA Systems — tap any one to visit it live."
+            subtitle="Four production systems from SPHILA Systems — tap any one to visit it live."
           />
         </Reveal>
         <v-row class="mt-8 platforms-row">

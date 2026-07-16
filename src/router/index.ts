@@ -37,7 +37,7 @@ const router = createRouter({
           meta: {
             title: 'Platforms',
             description:
-              'Live SPHILA Systems platforms — MarketPlace, ServiceHub and LendHand.',
+              'Live SPHILA Systems platforms — MarketPlace, ServiceHub, LendHand and ProductStore.',
           },
         },
         {

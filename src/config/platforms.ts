@@ -49,4 +49,15 @@ export const hostedPlatforms: HostedPlatform[] = [
     divisionKey: 'systems',
     category: 'Finance',
   },
+  {
+    id: 'productstore',
+    name: 'SPHILA ProductStore',
+    shortName: 'ProductStore',
+    description:
+      'Multi-tenant storefront for merchants — product catalogues, checkout, salon bookings, EFT and cash payments, and a merchant admin console.',
+    url: 'https://productstore.sphilagroup.com/',
+    icon: 'mdi-shopping-outline',
+    divisionKey: 'systems',
+    category: 'Commerce',
+  },
 ]

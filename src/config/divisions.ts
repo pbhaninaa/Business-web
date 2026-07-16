@@ -65,9 +65,9 @@ export const divisions: Record<DivisionKey, DivisionDefinition> = {
     icon: 'mdi-chip',
     accent: '#0369a1',
     description:
-      'Software, SaaS, cloud, automation and cybersecurity solutions — including live platforms MarketPlace, ServiceHub and LendHand.',
+      'Software, SaaS, cloud, automation and cybersecurity solutions — including live platforms MarketPlace, ServiceHub, LendHand and ProductStore.',
     overview:
-      'SPHILA Systems builds and operates digital platforms for African businesses. Our live suite includes MarketPlace (agriculture commerce), ServiceHub (local services marketplace) and LendHand (micro-lending), alongside custom software, cloud, automation and cybersecurity consulting.',
+      'SPHILA Systems builds and operates digital platforms for African businesses. Our live suite includes MarketPlace (agriculture commerce), ServiceHub (local services marketplace), LendHand (micro-lending) and ProductStore (multi-tenant storefronts), alongside custom software, cloud, automation and cybersecurity consulting.',
     heroImage:
       'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1600&q=80',
     featuredImage:
@@ -87,7 +87,7 @@ export const divisions: Record<DivisionKey, DivisionDefinition> = {
       { id: 'cyber', name: 'Cybersecurity', description: 'Controls, assessments and secure delivery practices.', icon: 'mdi-shield-lock' },
     ],
     faqs: [
-      { question: 'Which platforms are live now?', answer: 'MarketPlace, ServiceHub and LendHand are live at marketplace.sphilagroup.com, servicehub.sphilagroup.com and lendhand.sphilagroup.com.' },
+      { question: 'Which platforms are live now?', answer: 'MarketPlace, ServiceHub, LendHand and ProductStore are live at marketplace.sphilagroup.com, servicehub.sphilagroup.com, lendhand.sphilagroup.com and productstore.sphilagroup.com.' },
       { question: 'Do you build bespoke systems?', answer: 'Yes. We deliver tailored platforms alongside our SaaS products from the SPHILA ecosystem.' },
       { question: 'Can you integrate existing software?', answer: 'Yes. API-first delivery is a core part of our approach.' },
     ],

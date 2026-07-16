@@ -60,7 +60,7 @@ export const hero = {
   eyebrow: 'Group · Systems · Live products',
   title: 'Platforms that move real work forward',
   subtitle:
-    'MarketPlace, ServiceHub and LendHand are live now. SPHILA Systems builds software African businesses actually run on.',
+    'MarketPlace, ServiceHub, LendHand and ProductStore are live now. SPHILA Systems builds software African businesses actually run on.',
   primaryCta: { label: 'View live platforms', to: '/platforms' },
   secondaryCta: { label: 'Contact us', to: '/contact' },
   image:
@@ -68,9 +68,9 @@ export const hero = {
 }
 
 export const stats: StatItem[] = [
-  { id: 'platforms', label: 'Live platforms', value: 3 },
+  { id: 'platforms', label: 'Live platforms', value: 4 },
   { id: 'ops', label: 'Active division', value: 1 },
-  { id: 'projects', label: 'Products in production', value: 3 },
+  { id: 'projects', label: 'Products in production', value: 4 },
   { id: 'uptime', label: 'Service reliability focus', value: 99, suffix: '%' },
 ]
 

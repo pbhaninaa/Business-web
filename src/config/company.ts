@@ -6,7 +6,7 @@ export const company = {
   shortName: 'SPHILA',
   tagline: 'Software platforms that run real operations.',
   description:
-    'SPHILA Group builds and hosts digital platforms for African businesses. SPHILA Systems is live today with MarketPlace, ServiceHub and LendHand.',
+    'SPHILA Group builds and hosts digital platforms for African businesses. SPHILA Systems is live today with MarketPlace, ServiceHub, LendHand and ProductStore.',
   logoText: 'SPHILA',
   logo: logoUrl,
   logoCircle: logoCircleUrl,
