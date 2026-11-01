@@ -154,4 +154,306 @@ export const divisions: Record<DivisionKey, DivisionDefinition> = {
       { question: 'Is training safety-first?', answer: 'Yes. Safety protocols and progressive competency are non-negotiable.' },
     ],
   },
+  adventures: {
+    key: 'adventures',
+    name: 'SPHILA Adventures',
+    shortName: 'Adventures',
+    slug: 'adventures',
+    icon: 'mdi-hiking',
+    accent: '#ea580c',
+    description:
+      'Outdoor activities and games — guided hikes, quad biking, paintball and team-building days.',
+    overview:
+      'SPHILA Adventures runs guided outdoor experiences for individuals, families, schools and corporate teams — from trail hikes and quad bike rides to paintball, obstacle courses and full team-building days, all with trained guides and safety briefings.',
+    heroImage:
+      'https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Individuals & Families', 'Schools', 'Corporate Teams', 'Tourism', 'Events'],
+    services: [
+      { id: 'hiking', name: 'Guided Hiking', description: 'Day and overnight trail hikes led by experienced guides.', icon: 'mdi-hiking' },
+      { id: 'quad', name: 'Quad Biking', description: 'Guided quad bike trails for beginners and experienced riders.', icon: 'mdi-atv' },
+      { id: 'paintball', name: 'Paintball', description: 'Paintball games with full protective gear and marshals.', icon: 'mdi-pistol' },
+      { id: 'obstacle', name: 'Obstacle Courses', description: 'Outdoor challenge courses for all fitness levels.', icon: 'mdi-run-fast' },
+      { id: 'team-building', name: 'Team Building', description: 'Structured outdoor games and challenges for corporate teams.', icon: 'mdi-account-group' },
+      { id: 'mtb', name: 'Mountain Biking', description: 'Guided mountain bike routes with bike hire available.', icon: 'mdi-bike' },
+      { id: 'parties', name: 'Parties & Events', description: 'Birthday, school and private adventure day packages.', icon: 'mdi-party-popper' },
+    ],
+    faqs: [
+      { question: 'Do I need experience?', answer: 'No. Every activity starts with a safety briefing and guides adjust the pace to the group.' },
+      { question: 'Is there an age limit?', answer: 'Age and height limits vary by activity. Quad biking and paintball have minimum ages; ask us when booking.' },
+      { question: 'Can you host groups?', answer: 'Yes. We run packages for schools, birthday parties and corporate team-building days.' },
+    ],
+  },
+  range: {
+    key: 'range',
+    name: 'SPHILA Range',
+    shortName: 'Shooting Range',
+    slug: 'range',
+    icon: 'mdi-bullseye-arrow',
+    accent: '#b91c1c',
+    description:
+      'A supervised shooting range for practice sessions, firearm hire, competitions and corporate shoot days.',
+    overview:
+      'SPHILA Range is a controlled, range-officer supervised facility for licensed shooters and first-timers alike. Book a lane, hire a firearm under supervision, join a league or bring your team for a corporate shoot day.',
+    heroImage:
+      'https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Licensed Owners', 'First-time Shooters', 'Security Companies', 'Corporate Teams', 'Sport Shooters'],
+    services: [
+      { id: 'lanes', name: 'Lane Bookings', description: 'Hourly lane bookings with a range officer on duty.', icon: 'mdi-target' },
+      { id: 'hire', name: 'Firearm Hire', description: 'Supervised firearm hire for practice and try-before-you-buy sessions.', icon: 'mdi-pistol' },
+      { id: 'intro', name: 'Intro to Shooting', description: 'First-timer sessions covering safety, handling and fundamentals.', icon: 'mdi-account-tie' },
+      { id: 'competency', name: 'Competency Practice', description: 'Practice sessions ahead of competency and proficiency assessments.', icon: 'mdi-certificate' },
+      { id: 'competitions', name: 'Leagues & Competitions', description: 'Regular club shoots, leagues and ranked competitions.', icon: 'mdi-trophy' },
+      { id: 'corporate-shoot', name: 'Corporate Shoot Days', description: 'Private range bookings for teams and client events.', icon: 'mdi-account-group' },
+      { id: 'shop', name: 'Range Shop', description: 'Ammunition, targets, hearing and eye protection.', icon: 'mdi-store' },
+    ],
+    faqs: [
+      { question: 'Do I need a firearm licence?', answer: 'No licence is needed for supervised hire sessions. Bring your ID; licensed owners may use their own firearms.' },
+      { question: 'Is a range officer present?', answer: 'Yes. Every session is supervised by a qualified range officer.' },
+    ],
+  },
+  events: {
+    key: 'events',
+    name: 'SPHILA Events',
+    shortName: 'Events',
+    slug: 'events',
+    icon: 'mdi-calendar-star',
+    accent: '#c026d3',
+    description:
+      'End-to-end event planning — corporate functions, weddings, launches, sound, staging and décor.',
+    overview:
+      'SPHILA Events plans and runs events from first brief to final clean-up — venue sourcing, staging, sound and lighting, décor, catering coordination and on-the-day management, with SPHILA Security and Transport available as one package.',
+    heroImage:
+      'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Corporate', 'Weddings & Private', 'Government', 'Brands & Launches', 'Festivals'],
+    services: [
+      { id: 'planning', name: 'Event Planning', description: 'Concept, budgeting, suppliers and run-of-show.', icon: 'mdi-calendar-star' },
+      { id: 'corporate-events', name: 'Corporate Functions', description: 'Year-end functions, launches and conferences.', icon: 'mdi-domain' },
+      { id: 'weddings', name: 'Weddings & Celebrations', description: 'Weddings, birthdays and private celebrations.', icon: 'mdi-party-popper' },
+      { id: 'av', name: 'Sound, Lighting & Staging', description: 'PA systems, lighting rigs, stages and screens.', icon: 'mdi-microphone-variant' },
+      { id: 'decor', name: 'Décor & Tents', description: 'Marquees, furniture hire and themed décor.', icon: 'mdi-tent' },
+      { id: 'catering', name: 'Catering Coordination', description: 'Menus and vetted caterers for any headcount.', icon: 'mdi-food' },
+    ],
+    faqs: [
+      { question: 'How far in advance should I book?', answer: 'Ideally 6–8 weeks for large events, but we can turn smaller events around faster.' },
+      { question: 'Can you include security and transport?', answer: 'Yes. We can bundle SPHILA Security and SPHILA Transport into one quote.' },
+    ],
+  },
+  transport: {
+    key: 'transport',
+    name: 'SPHILA Transport',
+    shortName: 'Transport',
+    slug: 'transport',
+    icon: 'mdi-bus',
+    accent: '#2563eb',
+    description:
+      'Shuttles, airport transfers, tour buses and contracted staff transport.',
+    overview:
+      'SPHILA Transport moves people safely and on time — airport transfers, event and conference shuttles, tour transport for SPHILA Stay and Adventures guests, and contracted daily staff transport for businesses.',
+    heroImage:
+      'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Corporate', 'Tourism', 'Schools', 'Events', 'Government'],
+    services: [
+      { id: 'airport', name: 'Airport Transfers', description: 'Scheduled and on-demand airport pick-ups and drop-offs.', icon: 'mdi-airplane-takeoff' },
+      { id: 'shuttles', name: 'Event Shuttles', description: 'Shuttle loops for conferences, weddings and festivals.', icon: 'mdi-van-passenger' },
+      { id: 'staff', name: 'Staff Transport', description: 'Contracted daily transport for shift workers.', icon: 'mdi-bus' },
+      { id: 'tours-transport', name: 'Tour Transport', description: 'Guided tour and day-trip transport.', icon: 'mdi-map-marker-distance' },
+      { id: 'chauffeur', name: 'Chauffeur Service', description: 'Executive and VIP vehicles with driver.', icon: 'mdi-car-side' },
+    ],
+    faqs: [
+      { question: 'Are drivers vetted?', answer: 'Yes. All drivers hold professional driving permits and are background-checked.' },
+      { question: 'Do you offer monthly contracts?', answer: 'Yes. Staff transport is available on monthly and annual contracts.' },
+    ],
+  },
+  facilities: {
+    key: 'facilities',
+    name: 'SPHILA Facilities',
+    shortName: 'Facilities',
+    slug: 'facilities',
+    icon: 'mdi-broom',
+    accent: '#16a34a',
+    description:
+      'Cleaning, gardening, maintenance and pest control for offices, estates and retail.',
+    overview:
+      'SPHILA Facilities keeps buildings clean, safe and working — contract cleaning, landscaping, planned maintenance and pest control, often bundled with SPHILA Security for a single facilities contract.',
+    heroImage:
+      'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Offices', 'Residential Estates', 'Retail', 'Schools', 'Healthcare'],
+    services: [
+      { id: 'cleaning', name: 'Contract Cleaning', description: 'Daily, weekly and deep cleaning services.', icon: 'mdi-broom' },
+      { id: 'garden', name: 'Gardening & Landscaping', description: 'Garden maintenance and landscape projects.', icon: 'mdi-flower' },
+      { id: 'maintenance', name: 'Building Maintenance', description: 'Plumbing, electrical and general repairs.', icon: 'mdi-wrench' },
+      { id: 'pest', name: 'Pest Control', description: 'Scheduled and emergency pest treatments.', icon: 'mdi-bug' },
+      { id: 'hvac', name: 'HVAC Servicing', description: 'Air-conditioning installation and servicing.', icon: 'mdi-air-conditioner' },
+    ],
+    faqs: [
+      { question: 'Can facilities and security be one contract?', answer: 'Yes. Bundling SPHILA Facilities with SPHILA Security is common for estates and offices.' },
+    ],
+  },
+  academy: {
+    key: 'academy',
+    name: 'SPHILA Academy',
+    shortName: 'Academy',
+    slug: 'academy',
+    icon: 'mdi-school',
+    accent: '#7c3aed',
+    description:
+      'Short courses and skills training — security grades, first aid, IT, coding and guide training.',
+    overview:
+      'SPHILA Academy brings the training across the group into one place — security officer grades, first aid and safety, IT and coding bootcamps, and field-guide training — taught by practitioners from SPHILA divisions.',
+    heroImage:
+      'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80',
+    industries: ['School Leavers', 'Job Seekers', 'Corporate Upskilling', 'Security Officers'],
+    services: [
+      { id: 'security-grades', name: 'Security Officer Grades', description: 'Training towards security officer grade certification.', icon: 'mdi-shield-check' },
+      { id: 'first-aid', name: 'First Aid', description: 'First aid levels 1–3 and workplace safety.', icon: 'mdi-medical-bag' },
+      { id: 'coding', name: 'IT & Coding Bootcamps', description: 'Practical software, cloud and support skills.', icon: 'mdi-laptop' },
+      { id: 'guide', name: 'Field Guide Training', description: 'Hiking and outdoor guide training.', icon: 'mdi-hiking' },
+      { id: 'business', name: 'Small Business Skills', description: 'Bookkeeping, marketing and digital selling.', icon: 'mdi-chart-line' },
+    ],
+    faqs: [
+      { question: 'Are courses accredited?', answer: 'Selected courses are accredited; each course page states its certification.' },
+    ],
+  },
+  agri: {
+    key: 'agri',
+    name: 'SPHILA Agri',
+    shortName: 'Agri',
+    slug: 'agri',
+    icon: 'mdi-sprout',
+    accent: '#65a30d',
+    description:
+      'Farming, fresh produce supply and agri-consulting, connected to the MarketPlace platform.',
+    overview:
+      'SPHILA Agri grows and supplies fresh produce, supports emerging farmers with advisory services, and links growers to buyers through the SPHILA MarketPlace platform.',
+    heroImage:
+      'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Emerging Farmers', 'Retail & Wholesale', 'Restaurants', 'Co-operatives'],
+    services: [
+      { id: 'produce', name: 'Fresh Produce Supply', description: 'Vegetables and produce supplied to retailers and kitchens.', icon: 'mdi-sprout' },
+      { id: 'livestock', name: 'Livestock', description: 'Livestock farming and supply.', icon: 'mdi-cow' },
+      { id: 'advisory', name: 'Farmer Advisory', description: 'Planning, soil and crop advisory for emerging farmers.', icon: 'mdi-tractor' },
+      { id: 'market-access', name: 'Market Access', description: 'Selling through SPHILA MarketPlace.', icon: 'mdi-cart' },
+      { id: 'irrigation', name: 'Irrigation', description: 'Irrigation design and installation.', icon: 'mdi-water' },
+    ],
+    faqs: [
+      { question: 'Can I sell my produce through SPHILA?', answer: 'Yes. Growers can list on SPHILA MarketPlace and access our buyer network.' },
+    ],
+  },
+  energy: {
+    key: 'energy',
+    name: 'SPHILA Energy',
+    shortName: 'Energy',
+    slug: 'energy',
+    icon: 'mdi-solar-power',
+    accent: '#ca8a04',
+    description:
+      'Solar installations, inverters and backup power for homes and businesses.',
+    overview:
+      'SPHILA Energy keeps the lights on through load-shedding — solar PV, inverter and battery backup systems, sized, installed and maintained for homes, farms and businesses.',
+    heroImage:
+      'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Homes', 'Small Business', 'Farms', 'Commercial Buildings'],
+    services: [
+      { id: 'solar', name: 'Solar PV Installation', description: 'Rooftop and ground-mount solar systems.', icon: 'mdi-solar-power' },
+      { id: 'backup', name: 'Inverters & Batteries', description: 'Backup power systems for load-shedding.', icon: 'mdi-battery-charging' },
+      { id: 'electrical', name: 'Electrical Installations', description: 'Compliant electrical work and certificates.', icon: 'mdi-lightning-bolt' },
+      { id: 'efficiency', name: 'Energy Audits', description: 'Usage audits and efficiency recommendations.', icon: 'mdi-lightbulb-on' },
+    ],
+    faqs: [
+      { question: 'How big a system do I need?', answer: 'We size systems from a site visit and your electricity bills, then quote options.' },
+    ],
+  },
+  logistics: {
+    key: 'logistics',
+    name: 'SPHILA Logistics',
+    shortName: 'Logistics',
+    slug: 'logistics',
+    icon: 'mdi-truck-delivery',
+    accent: '#0369a1',
+    description:
+      'Courier, last-mile delivery and storage for online sellers and businesses.',
+    overview:
+      'SPHILA Logistics handles the physical side of commerce — warehousing, pick-and-pack, courier and last-mile delivery — with direct integration for ProductStore and MarketPlace sellers.',
+    heroImage:
+      'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
+    industries: ['E-commerce', 'Retail', 'Agriculture', 'Manufacturing'],
+    services: [
+      { id: 'courier', name: 'Courier', description: 'Same-day and next-day parcel delivery.', icon: 'mdi-truck-delivery' },
+      { id: 'last-mile', name: 'Last-mile Delivery', description: 'Delivery for ProductStore and MarketPlace orders.', icon: 'mdi-package-variant' },
+      { id: 'warehousing', name: 'Warehousing', description: 'Storage, stock control and pick-and-pack.', icon: 'mdi-warehouse' },
+    ],
+    faqs: [
+      { question: 'Do you integrate with ProductStore?', answer: 'Yes. ProductStore orders can be dispatched directly to SPHILA Logistics.' },
+    ],
+  },
+  construction: {
+    key: 'construction',
+    name: 'SPHILA Construction',
+    shortName: 'Construction',
+    slug: 'construction',
+    icon: 'mdi-hard-hat',
+    accent: '#d97706',
+    description:
+      'Building, renovations and property maintenance for residential and commercial clients.',
+    overview:
+      'SPHILA Construction delivers building and renovation projects on time and on budget — new builds, extensions, renovations, paving and fencing, plus ongoing property maintenance.',
+    heroImage:
+      'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Homeowners', 'Commercial Property', 'Estates', 'Government'],
+    services: [
+      { id: 'builds', name: 'New Builds & Extensions', description: 'Residential and commercial building projects.', icon: 'mdi-office-building' },
+      { id: 'renovations', name: 'Renovations', description: 'Kitchens, bathrooms and full home renovations.', icon: 'mdi-home-edit' },
+      { id: 'fencing', name: 'Paving & Fencing', description: 'Paving, walls, fencing and gates.', icon: 'mdi-hammer-wrench' },
+    ],
+    faqs: [
+      { question: 'Do you handle plans and approvals?', answer: 'We work with architects to manage plans and municipal approvals.' },
+    ],
+  },
+  media: {
+    key: 'media',
+    name: 'SPHILA Media',
+    shortName: 'Media',
+    slug: 'media',
+    icon: 'mdi-camera',
+    accent: '#db2777',
+    description:
+      'Photography, video, branding and social media for businesses and events.',
+    overview:
+      'SPHILA Media creates the content businesses need — photography, video production, drone footage, branding and social media management — for clients and for every SPHILA division.',
+    heroImage:
+      'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=80',
+    featuredImage:
+      'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80',
+    industries: ['Small Business', 'Corporate', 'Events', 'Hospitality'],
+    services: [
+      { id: 'photo', name: 'Photography', description: 'Product, corporate and event photography.', icon: 'mdi-camera' },
+      { id: 'video', name: 'Video Production', description: 'Adverts, corporate videos and event highlights.', icon: 'mdi-video' },
+      { id: 'drone', name: 'Drone Footage', description: 'Aerial photo and video.', icon: 'mdi-drone' },
+      { id: 'branding', name: 'Branding & Design', description: 'Logos, brand identity and print design.', icon: 'mdi-palette' },
+      { id: 'social', name: 'Social Media', description: 'Content calendars and account management.', icon: 'mdi-instagram' },
+    ],
+    faqs: [
+      { question: 'Do you cover events?', answer: 'Yes. Photo and video coverage pairs well with SPHILA Events.' },
+    ],
+  },
 }

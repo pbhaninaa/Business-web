@@ -1,15 +1,14 @@
 <script setup lang="ts">
-import { computed } from 'vue'
 import HeroBanner from '@/components/common/HeroBanner.vue'
 import SectionTitle from '@/components/common/SectionTitle.vue'
 import Reveal from '@/components/common/Reveal.vue'
 import PlatformCard from '@/components/cards/PlatformCard.vue'
+import DivisionCard from '@/components/cards/DivisionCard.vue'
 import { company } from '@/config/company'
 import { hero } from '@/config/content'
 import { useDivisions } from '@/composables/useDivisions'
 
 const { enabledPlatforms, enabledDivisions } = useDivisions()
-const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'systems'))
 </script>
 
 <template>
@@ -36,22 +35,26 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
         <Reveal>
           <SectionTitle
             eyebrow="SPHILA Group"
-            title="Systems first. More divisions as we grow."
+            title="Our divisions"
             :subtitle="company.description"
           />
-          <div class="mt-8 action-row">
-            <v-btn to="/about" color="primary" size="large">About us</v-btn>
-            <v-btn
-              v-if="systems"
-              :to="`/divisions/${systems.slug}`"
-              variant="outlined"
-              color="primary"
-              size="large"
-            >
-              SPHILA Systems
-            </v-btn>
-          </div>
         </Reveal>
+        <v-row class="mt-8">
+          <v-col
+            v-for="(d, i) in enabledDivisions"
+            :key="d.key"
+            cols="12"
+            sm="6"
+            md="4"
+          >
+            <Reveal :delay="(i % 3) * 90">
+              <DivisionCard :division="d" />
+            </Reveal>
+          </v-col>
+        </v-row>
+        <div class="mt-8 action-row">
+          <v-btn to="/about" color="primary" size="large">About us</v-btn>
+        </div>
       </div>
     </section>
 
@@ -72,7 +75,7 @@ const systems = computed(() => enabledDivisions.value.find((d) => d.key === 'sys
             sm="6"
             md="4"
           >
-            <Reveal :delay="i * 90">
+            <Reveal :delay="(i % 3) * 90">
               <PlatformCard :platform="p" />
             </Reveal>
           </v-col>

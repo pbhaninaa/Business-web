@@ -50,6 +50,15 @@ const router = createRouter({
           },
         },
         {
+          path: 'divisions',
+          name: 'divisions',
+          component: () => import('@/views/DivisionsView.vue'),
+          meta: {
+            title: 'Divisions',
+            description: 'All SPHILA Group divisions.',
+          },
+        },
+        {
           path: 'divisions/:slug',
           name: 'division',
           component: () => import('@/views/DivisionView.vue'),
