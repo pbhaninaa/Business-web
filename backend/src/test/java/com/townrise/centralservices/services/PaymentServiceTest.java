@@ -30,7 +30,7 @@ class PaymentServiceTest {
 
     @BeforeEach
     void setUp() {
-        ReflectionTestUtils.setField(paymentService, "paymentProvider", "peach");
+        ReflectionTestUtils.setField(paymentService, "paymentProvider", "paystack");
         ReflectionTestUtils.setField(paymentService, "sandboxMode", true);
         ReflectionTestUtils.setField(paymentService, "paymentApiKey", "test-key");
         ReflectionTestUtils.setField(paymentService, "merchantId", "test-merchant");

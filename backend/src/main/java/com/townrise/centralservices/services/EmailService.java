@@ -36,7 +36,7 @@ public class EmailService {
     @Value("${SENDGRID_API_KEY:${spring.mail.password:}}")
     private String sendGridApiKey;
 
-    @Value("${app.mail.sendgrid.force-web-api:false}")
+    @Value("${app.mail.sendgrid.force-web-api:true}")
     private boolean forceSendGridWebApi;
 
     @Value("${app.mail.from}")

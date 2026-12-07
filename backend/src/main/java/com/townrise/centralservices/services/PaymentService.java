@@ -25,7 +25,7 @@ public class PaymentService {
     private final PaymentLogRepository paymentLogRepository;
     private final AuditLogService auditLogService;
 
-    @Value("${app.payment.provider:peach}")
+    @Value("${app.payment.provider:paystack}")
     private String paymentProvider;
 
     @Value("${app.payment.sandbox:true}")
@@ -112,6 +112,8 @@ public class PaymentService {
         // TODO: Implement real payment gateway integration
         // For now, we'll have a placeholder that can be extended
         switch (paymentProvider.toLowerCase()) {
+            case "paystack":
+                return processPaystackPayment(paymentLog);
             case "peach":
                 return processPeachPayment(paymentLog);
             case "payfast":
@@ -123,6 +125,13 @@ public class PaymentService {
                 paymentLog.setErrorMessage("Unsupported payment provider: " + paymentProvider);
                 return false;
         }
+    }
+
+    private boolean processPaystackPayment(PaymentLog paymentLog) {
+        log.warn("Paystack checkout is handled by each product API. Central log only. Transaction: {}",
+                paymentLog.getTransactionId());
+        paymentLog.setErrorMessage("Paystack initialize lives on the product backends (PAYSTACK_SECRET_KEY)");
+        return false;
     }
 
     /**
