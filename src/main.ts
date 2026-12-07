@@ -5,6 +5,7 @@ import router from './router'
 import { createVuetifyPlugin } from './plugins/vuetify'
 import { useThemeStore } from './stores/theme'
 import './styles/main.scss'
+import './styles/btn-design-rules.css'
 import 'vuetify/styles'
 import '@mdi/font/css/materialdesignicons.css'
 
