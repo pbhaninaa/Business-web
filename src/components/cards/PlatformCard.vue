@@ -56,6 +56,16 @@ onBeforeUnmount(() => {
     <div class="platform-cat">{{ platform.category }}</div>
     <p class="platform-desc">{{ platform.description }}</p>
 
+    <div class="platform-benefits">
+      <div class="platform-benefits-label">Benefits</div>
+      <ul>
+        <li v-for="benefit in platform.benefits" :key="benefit">
+          <v-icon icon="mdi-check-circle" size="16" />
+          <span>{{ benefit }}</span>
+        </li>
+      </ul>
+    </div>
+
     <div class="platform-cta">
       Visit platform
       <v-icon icon="mdi-arrow-top-right" size="18" />
@@ -68,7 +78,7 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   height: 100%;
-  min-height: 280px;
+  min-height: 360px;
   padding: 1.35rem 1.35rem 1.25rem;
   border-radius: 22px;
   color: inherit;
@@ -168,12 +178,49 @@ onBeforeUnmount(() => {
 }
 
 .platform-desc {
-  margin: 0.95rem 0 1.35rem;
+  margin: 0.95rem 0 1rem;
   color: rgba(15, 54, 61, 0.72);
   font-size: 0.94rem;
   line-height: 1.55;
+  transform: translateZ(10px);
+}
+
+.platform-benefits {
+  margin: 0 0 1.25rem;
   flex: 1;
   transform: translateZ(10px);
+}
+
+.platform-benefits-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0f766e;
+  margin-bottom: 0.45rem;
+}
+
+.platform-benefits ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.platform-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: rgba(15, 54, 61, 0.82);
+}
+
+.platform-benefits li .v-icon {
+  color: #0d9488;
+  margin-top: 0.12rem;
+  flex-shrink: 0;
 }
 
 .platform-cta {

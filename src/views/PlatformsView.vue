@@ -14,7 +14,7 @@ const { enabledPlatforms } = useDivisions()
       brand="SPHILA"
       eyebrow="Live platforms"
       title="Products you can open today"
-      subtitle="Four production systems from SPHILA Systems — open any one to visit it live."
+      subtitle="Four production systems from SPHILA Systems — read what each one does, the benefits, then open it live."
       image="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1800&q=80"
     >
       <template #actions>
@@ -32,7 +32,7 @@ const { enabledPlatforms } = useDivisions()
         <SectionTitle
           eyebrow="SPHILA Systems"
           title="Hosted products"
-          subtitle="MarketPlace, ServiceHub, LendHand and ProductStore are live in production."
+          subtitle="MarketPlace, ServiceHub, LendHand and ProductStore — description, benefits, and a live link for each."
         />
       </Reveal>
       <v-row class="mt-8 platforms-row">
@@ -41,7 +41,7 @@ const { enabledPlatforms } = useDivisions()
           :key="p.id"
           cols="12"
           sm="6"
-          md="4"
+          md="6"
         >
           <Reveal :delay="i * 90">
             <PlatformCard :platform="p" />

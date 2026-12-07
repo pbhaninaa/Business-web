@@ -64,7 +64,7 @@ const { enabledPlatforms, enabledDivisions } = useDivisions()
           <SectionTitle
             eyebrow="Live platforms"
             title="Products you can open today"
-            subtitle="Four production systems from SPHILA Systems — tap any one to visit it live."
+            subtitle="Four production systems from SPHILA Systems — each with what it does and why it helps. Tap any one to visit it live."
           />
         </Reveal>
         <v-row class="mt-8 platforms-row">
@@ -73,7 +73,7 @@ const { enabledPlatforms, enabledDivisions } = useDivisions()
             :key="p.id"
             cols="12"
             sm="6"
-            md="4"
+            md="6"
           >
             <Reveal :delay="(i % 3) * 90">
               <PlatformCard :platform="p" />

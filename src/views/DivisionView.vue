@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import HeroBanner from '@/components/common/HeroBanner.vue'
 import SectionTitle from '@/components/common/SectionTitle.vue'
 import PlatformCard from '@/components/cards/PlatformCard.vue'
+import ServiceCard from '@/components/cards/ServiceCard.vue'
 import FAQAccordion from '@/components/common/FAQAccordion.vue'
 import { useDivisions } from '@/composables/useDivisions'
 
@@ -35,14 +36,27 @@ const platforms = computed(() =>
       <SectionTitle eyebrow="Overview" :title="`About ${division.shortName}`" :subtitle="division.overview" />
     </section>
 
+    <section v-if="division.services.length" class="container-pad pb-10 pb-md-16">
+      <SectionTitle
+        eyebrow="What we offer"
+        title="Services"
+        subtitle="Each service includes a short description of what you get."
+      />
+      <v-row class="mt-6 mt-md-8">
+        <v-col v-for="s in division.services" :key="s.id" cols="12" sm="6" md="4">
+          <ServiceCard :icon="s.icon" :name="s.name" :description="s.description" />
+        </v-col>
+      </v-row>
+    </section>
+
     <section v-if="platforms.length" class="container-pad pb-10 pb-md-16">
       <SectionTitle
         eyebrow="Live platforms"
         title="Hosted products"
-        subtitle="Open any product below — these are live production systems."
+        subtitle="Each live system includes a description, the benefits, and a link to open it in production."
       />
       <v-row class="mt-6 mt-md-8">
-        <v-col v-for="p in platforms" :key="p.id" cols="12" sm="6" md="4">
+        <v-col v-for="p in platforms" :key="p.id" cols="12" sm="6" md="6">
           <PlatformCard :platform="p" />
         </v-col>
       </v-row>
